@@ -1,0 +1,19 @@
+meta {
+  name: Update Post
+  type: http
+  seq: 8
+}
+
+put {
+  url: {{baseUrl}}/post
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "id": {{post_id_0}},
+    "title": "Updated Title",
+    "content": "Updated content here"
+  }
+}

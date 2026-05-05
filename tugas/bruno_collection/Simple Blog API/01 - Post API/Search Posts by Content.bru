@@ -1,0 +1,15 @@
+meta {
+  name: Search Posts by Content
+  type: http
+  seq: 7
+}
+
+get {
+  url: {{baseUrl}}/posts/search/content?query=boot
+  body: none
+  auth: none
+}
+
+params:query {
+  query: boot
+}

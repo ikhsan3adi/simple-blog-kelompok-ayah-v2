@@ -1,0 +1,15 @@
+meta {
+  name: Get Post by ID
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{baseUrl}}/post?id={{post_id_0}}
+  body: none
+  auth: none
+}
+
+params:query {
+  id: {{post_id_0}}
+}

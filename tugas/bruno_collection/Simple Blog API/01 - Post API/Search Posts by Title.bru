@@ -1,0 +1,15 @@
+meta {
+  name: Search Posts by Title
+  type: http
+  seq: 6
+}
+
+get {
+  url: {{baseUrl}}/posts/search/title?query=Spring
+  body: none
+  auth: none
+}
+
+params:query {
+  query: Spring
+}

@@ -1,0 +1,16 @@
+meta {
+  name: Search Comments
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{baseUrl}}/comments/search?post_id={{post_id_0}}&query=great
+  body: none
+  auth: none
+}
+
+params:query {
+  post_id: {{post_id_0}}
+  query: great
+}

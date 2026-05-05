@@ -1,0 +1,21 @@
+meta {
+  name: Get Comments by Post ID
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/comments?post_id={{post_id_0}}
+  body: none
+  auth: none
+}
+
+params:query {
+  post_id: {{post_id_0}}
+}
+
+script:post-response {
+  if (res.body) {
+    bru.setEnvVar("comment_id_0", res.body[0].id)
+  }
+}

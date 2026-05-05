@@ -1,0 +1,17 @@
+meta {
+  name: Get All Posts
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/posts
+  body: none
+  auth: none
+}
+
+script:post-response {
+  if (res.body) {
+    bru.setEnvVar("post_id_0", res.body[0].id)
+  }
+}

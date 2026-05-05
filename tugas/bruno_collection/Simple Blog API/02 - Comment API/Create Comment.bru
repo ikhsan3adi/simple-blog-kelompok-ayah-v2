@@ -1,0 +1,19 @@
+meta {
+  name: Create Comment
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{baseUrl}}/comment
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "postId": {{post_id_0}},
+    "user": "testuser",
+    "comment": "This is my comment"
+  }
+}

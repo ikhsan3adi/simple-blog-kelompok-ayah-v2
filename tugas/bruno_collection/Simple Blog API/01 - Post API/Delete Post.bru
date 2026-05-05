@@ -1,0 +1,15 @@
+meta {
+  name: Delete Post
+  type: http
+  seq: 9
+}
+
+delete {
+  url: {{baseUrl}}/post?id={{post_id_0}}
+  body: none
+  auth: none
+}
+
+params:query {
+  id: {{post_id_0}}
+}
